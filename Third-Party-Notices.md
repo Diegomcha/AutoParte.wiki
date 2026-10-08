@@ -1,4 +1,4 @@
-*Last updated: 2026-10-08 18:53:23 UTC*
+*Last updated: 2026-10-08 19:32:02 UTC*
 
 ## 1. Frontend (npm)
 
@@ -224,7 +224,7 @@
 | annotated-types | 0.8.0 | MIT |
 | antlr4-python3-runtime | 4.9.3 | BSD |
 | anyio | 4.14.2 | MIT |
-| autoparte-ocr | 0.1.dev1+gc52b068fc | GPL-3.0-or-later |
+| autoparte-ocr | 0.1.dev1+gdf8b9a50d | GPL-3.0-or-later |
 | certifi | 2026.7.22 | Mozilla Public License 2.0 (MPL 2.0) |
 | charset-normalizer | 3.5.1 | MIT |
 | click | 8.4.2 | BSD-3-Clause |
