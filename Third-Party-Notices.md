@@ -1,4 +1,4 @@
-*Last updated: 2026-10-12 19:57:36 UTC*
+*Last updated: 2026-10-12 20:40:29 UTC*
 
 ## 1. Frontend (npm)
 
@@ -224,12 +224,15 @@
 | annotated-doc | 0.0.5 | MIT |
 | annotated-types | 0.8.0 | MIT |
 | anyio | 4.15.1 | MIT |
-| autoparte-ocr | 0.1.dev1+g73fbe7977 | GPL-3.0-or-later |
+| autoparte-ocr | 0.1.dev1+g0e423cf1c | GPL-3.0-or-later |
 | certifi | 2026.7.22 | Mozilla Public License 2.0 (MPL 2.0) |
 | charset-normalizer | 3.5.2 | MIT |
 | click | 8.5.0 | BSD-3-Clause |
 | colorlog | 6.12.0 | MIT License |
 | coverage | 7.16.2 | Apache-2.0 |
+| cuda-bindings | 13.4.3 | Apache-2.0 |
+| cuda-pathfinder | 1.8.3 | Apache-2.0 |
+| cuda-toolkit | 13.0.2 | UNKNOWN |
 | detect-installer | 0.2.1 | 0BSD |
 | dnspython | 2.9.0 | ISC |
 | email-validator | 2.3.0 | The Unlicense (Unlicense) |
@@ -237,7 +240,9 @@
 | fastapi-cli | 0.0.32 | MIT |
 | fastapi-cloud-cli | 0.26.0 | MIT License |
 | fastar | 0.12.0 | MIT |
+| filelock | 4.1.1 | MIT |
 | flatbuffers | 25.12.19 | Apache Software License |
+| fsspec | 2026.9.0 | BSD-3-Clause |
 | googleapis-common-protos | 1.75.5 | Apache-2.0 |
 | granian | 2.8.4 | BSD License |
 | h11 | 0.16.0 | MIT License |
@@ -250,8 +255,25 @@
 | markdown-it-py | 4.2.0 | MIT License |
 | MarkupSafe | 3.0.4 | BSD-3-Clause |
 | mdurl | 0.1.2 | MIT License |
+| mpmath | 1.3.0 | BSD License |
 | mrz | 0.6.2 | GNU General Public License v3 (GPLv3) |
+| networkx | 3.6.1 | BSD-3-Clause |
 | numpy | 2.4.6 | BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0 |
+| nvidia-cublas | 13.1.0.3 | LicenseRef-NVIDIA-Proprietary |
+| nvidia-cuda-cupti | 13.0.85 | Other/Proprietary License |
+| nvidia-cuda-nvrtc | 13.0.88 | Other/Proprietary License |
+| nvidia-cuda-runtime | 13.0.96 | LicenseRef-NVIDIA-Proprietary |
+| nvidia-cudnn-cu13 | 9.19.0.56 | LicenseRef-NVIDIA-Proprietary |
+| nvidia-cufft | 12.0.0.61 | Other/Proprietary License |
+| nvidia-cufile | 1.15.1.6 | Other/Proprietary License |
+| nvidia-curand | 10.4.0.35 | Other/Proprietary License |
+| nvidia-cusolver | 12.0.4.66 | Other/Proprietary License |
+| nvidia-cusparse | 12.6.3.3 | Other/Proprietary License |
+| nvidia-cusparselt-cu13 | 0.8.0 | NVIDIA Proprietary Software |
+| nvidia-nccl-cu13 | 2.28.9 | LicenseRef-NVIDIA-Proprietary |
+| nvidia-nvjitlink | 13.0.88 | Other/Proprietary License |
+| nvidia-nvshmem-cu13 | 3.4.5 | LicenseRef-NVIDIA-Proprietary |
+| nvidia-nvtx | 13.0.85 | Other/Proprietary License |
 | omegaconf | 2.4.0 | BSD License |
 | onnxruntime | 1.31.0 | MIT License |
 | onnxruntime-gpu | 1.31.0 | MIT License |
@@ -289,7 +311,10 @@
 | shellingham | 1.5.4 | ISC License (ISCL) |
 | six | 1.17.0 | MIT License |
 | starlette | 1.7.0 | BSD-3-Clause |
+| sympy | 1.14.0 | BSD License |
+| torch | 2.11.0 | BSD-3-Clause |
 | tqdm | 4.70.1 | MPL-2.0 AND MIT |
+| triton | 3.6.0 | MIT License |
 | typer | 0.27.3 | MIT |
 | typing-inspection | 0.4.4 | MIT |
 | typing\_extensions | 4.16.0 | PSF-2.0 |
