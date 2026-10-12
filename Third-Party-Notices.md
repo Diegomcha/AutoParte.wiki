@@ -1,4 +1,4 @@
-*Last updated: 2026-10-08 19:38:19 UTC*
+*Last updated: 2026-10-12 19:57:36 UTC*
 
 ## 1. Frontend (npm)
 
@@ -220,41 +220,41 @@
 
 | Package | Version | License |
 |---|---|---|
+| agent-detector | 2.0.0 | MIT |
 | annotated-doc | 0.0.5 | MIT |
 | annotated-types | 0.8.0 | MIT |
-| antlr4-python3-runtime | 4.9.3 | BSD |
-| anyio | 4.14.2 | MIT |
-| autoparte-ocr | 0.1.dev1+g7472cd918 | GPL-3.0-or-later |
+| anyio | 4.15.1 | MIT |
+| autoparte-ocr | 0.1.dev1+g73fbe7977 | GPL-3.0-or-later |
 | certifi | 2026.7.22 | Mozilla Public License 2.0 (MPL 2.0) |
-| charset-normalizer | 3.5.1 | MIT |
-| click | 8.4.2 | BSD-3-Clause |
+| charset-normalizer | 3.5.2 | MIT |
+| click | 8.5.0 | BSD-3-Clause |
 | colorlog | 6.12.0 | MIT License |
-| coverage | 7.15.4 | Apache-2.0 |
-| detect-installer | 0.1.0 | 0BSD |
-| dnspython | 2.8.0 | ISC License (ISCL) |
+| coverage | 7.16.2 | Apache-2.0 |
+| detect-installer | 0.2.1 | 0BSD |
+| dnspython | 2.9.0 | ISC |
 | email-validator | 2.3.0 | The Unlicense (Unlicense) |
 | fastapi | 0.143.0 | MIT |
 | fastapi-cli | 0.0.32 | MIT |
-| fastapi-cloud-cli | 0.23.0 | MIT License |
-| fastar | 0.11.0 | MIT |
+| fastapi-cloud-cli | 0.26.0 | MIT License |
+| fastar | 0.12.0 | MIT |
 | flatbuffers | 25.12.19 | Apache Software License |
 | googleapis-common-protos | 1.75.5 | Apache-2.0 |
 | granian | 2.8.4 | BSD License |
 | h11 | 0.16.0 | MIT License |
 | httpcore | 1.0.9 | BSD-3-Clause |
-| httptools | 0.8.0 | MIT |
+| httptools | 0.9.0 | MIT |
 | httpx | 0.28.1 | BSD License |
-| idna | 3.18 | BSD-3-Clause |
-| iniconfig | 2.3.0 | MIT |
+| idna | 3.20 | BSD-3-Clause |
+| iniconfig | 2.3.1 | MIT |
 | Jinja2 | 3.1.6 | BSD License |
 | markdown-it-py | 4.2.0 | MIT License |
-| MarkupSafe | 3.0.3 | BSD-3-Clause |
+| MarkupSafe | 3.0.4 | BSD-3-Clause |
 | mdurl | 0.1.2 | MIT License |
 | mrz | 0.6.2 | GNU General Public License v3 (GPLv3) |
 | numpy | 2.4.6 | BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0 |
-| omegaconf | 2.3.1 | BSD License |
-| onnxruntime | 1.30.0 | MIT License |
-| onnxruntime-gpu | 1.30.0 | MIT License |
+| omegaconf | 2.4.0 | BSD License |
+| onnxruntime | 1.31.0 | MIT License |
+| onnxruntime-gpu | 1.31.0 | MIT License |
 | opencv-python-headless | 5.0.0.93 | Apache Software License |
 | opentelemetry-api | 1.45.1 | Apache-2.0 |
 | opentelemetry-exporter-http-transport | 0.66b1 | Apache-2.0 |
@@ -267,37 +267,37 @@
 | packaging | 26.3 | Apache-2.0 OR BSD-2-Clause |
 | pillow | 12.3.0 | MIT-CMU |
 | pluggy | 1.6.0 | MIT License |
-| protobuf | 7.35.1 | 3-Clause BSD License |
+| protobuf | 7.36.2 | 3-Clause BSD License |
 | pyclipper | 1.4.0 | MIT License |
-| pydantic | 2.13.4 | MIT |
+| pydantic | 2.14.1 | MIT |
 | pydantic-extra-types | 2.11.1 | MIT |
 | pydantic-settings | 2.15.0 | MIT |
-| pydantic\_core | 2.46.4 | MIT |
+| pydantic\_core | 2.50.1 | MIT |
 | Pygments | 2.21.0 | BSD-2-Clause |
 | pytest | 9.1.1 | MIT |
 | pytest-cov | 7.1.0 | MIT |
-| python-dotenv | 1.2.3 | BSD-3-Clause |
+| python-dotenv | 1.2.4 | BSD-3-Clause |
 | python-multipart | 0.0.32 | Apache-2.0 |
 | PyYAML | 6.0.3 | MIT License |
-| rapidocr | 3.9.2 | Apache-2.0 |
+| rapidocr | 3.10.0 | Apache-2.0 |
 | requests | 2.34.2 | Apache Software License |
 | rich | 15.0.0 | MIT License |
-| rich-toolkit | 0.20.3 | MIT |
+| rich-toolkit | 0.20.6 | MIT |
 | rignore | 0.8.1 | MIT |
-| sentry-sdk | 2.68.0 | MIT |
-| shapely | 2.1.2 | BSD License |
+| sentry-sdk | 2.72.0 | MIT |
+| shapely | 2.2.0 | BSD-3-Clause |
 | shellingham | 1.5.4 | ISC License (ISCL) |
 | six | 1.17.0 | MIT License |
-| starlette | 1.6.0 | BSD-3-Clause |
-| tqdm | 4.70.0 | MPL-2.0 AND MIT |
-| typer | 0.27.1 | MIT |
+| starlette | 1.7.0 | BSD-3-Clause |
+| tqdm | 4.70.1 | MPL-2.0 AND MIT |
+| typer | 0.27.3 | MIT |
 | typing-inspection | 0.4.4 | MIT |
 | typing\_extensions | 4.16.0 | PSF-2.0 |
-| urllib3 | 2.7.0 | MIT |
-| uvicorn | 0.52.3 | BSD-3-Clause |
+| urllib3 | 2.8.0 | MIT |
+| uvicorn | 0.54.0 | BSD-3-Clause |
 | uvloop | 0.23.0 | Apache Software License; MIT License |
-| watchfiles | 1.2.0 | MIT License |
-| websockets | 17.0.1 | BSD-3-Clause |
+| watchfiles | 1.3.0 | MIT License |
+| websockets | 17.2 | BSD-3-Clause |
 
 ## 3. Backend (mvn)
 
