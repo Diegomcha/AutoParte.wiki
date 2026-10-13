@@ -1,22 +1,22 @@
 This guide explains how to self-host AutoParte with Docker, configure the required secrets, and operate it safely in a production environment.
 
-# Deployment
+## 1. Overview
 
 AutoParte runs as a Docker Compose stack. The default setup includes the web application, database, OCR worker, and an optional Cloudflare Tunnel service for secure public access.
 
-## 1. Prerequisites
+## 2. Prerequisites
 
 - A Linux host with at least 2 GB of RAM
 - [Docker Engine](https://docs.docker.com/engine/) v25 or newer
 - [Docker Compose](https://docs.docker.com/compose/) v2
 - A Cloudflare account and a registered domain if you want to expose the app through a Cloudflare Tunnel
 
-## 2. Prepare the deployment directory
+## 3. Prepare the deployment directory
 
 1. Download or copy the [`docker-compose.yml`](https://github.com/Diegomcha/AutoParte/blob/main/docker-compose.yml) file onto your host.
 2. Create a `secrets/` directory alongside it.
 
-## 3. Configure secrets
+## 4. Configure secrets
 
 ```txt
 .
@@ -74,7 +74,7 @@ This file sets the password for the initial `admin` user created on first boot.
 
 To disable the bootstrap password, remove both the file and the corresponding secret entry from `docker-compose.yml` in the `secrets` section & the `app` service.
 
-## 4. Optional configuration
+## 5. Optional configuration
 
 ### A. Enable GPU acceleration for OCR
 
@@ -105,7 +105,7 @@ This is simpler but less secure than using Cloudflare Tunnel.
 
 By default, the default `docker-compose.yml` uses the ministry's pre-production SES endpoint. To switch to the live production endpoint, remove the `AUTOPARTE_SES_URL` environment variable from the `app` service in `docker-compose.yml`.
 
-## 5. Start the application
+## 6. Start the application
 
 From the directory containing `docker-compose.yml`, run:
 
@@ -115,7 +115,7 @@ docker compose up -d
 
 This starts the full stack in detached mode.
 
-## 6. First login
+## 7. First login
 
 1. Open the application through your configured Cloudflare route, or via `http://<host-ip>:8080` if you are running without Cloudflare Tunnel.
 2. Sign in with the password from `secrets/initial_admin_password.txt` (or `admin` if no password file is present).
