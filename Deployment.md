@@ -120,9 +120,7 @@ This starts the full stack in detached mode.
 1. Open the application through your configured Cloudflare route, or via `http://<host-ip>:8080` if you are running without Cloudflare Tunnel.
 2. Sign in with the password from `secrets/initial_admin_password.txt` (or `admin` if no password file is present).
 
----
-
-## Production hardening checklist
+## 8. Production hardening checklist
 
 Before running AutoParte in a live production environment, verify the following:
 
