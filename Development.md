@@ -14,7 +14,7 @@ AutoParte/
 └── docker-compose.yml      # Docker Compose configuration
 ```
 
-The root `docker-compose.yml` is intended for deployment. See [Deployment](Deployment.md) for instructions on running the complete production stack.
+The root `docker-compose.yml` is intended for deployment. See [Deployment](Deployment) for instructions on running the complete production stack.
 
 ## 1. Prerequisites
 
