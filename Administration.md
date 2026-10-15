@@ -84,6 +84,8 @@ This screen allows the administrator to configure the system settings. The confi
 
 This section allows administrators to update the credentials used to connect to the SES Web Services API.
 
+To obtain these follow the steps described in [Annex A](#annex-a-obtaining-ses-credentials).
+
 When credentials are changed, the system validates them automatically.  
 If validation fails, **the system will not attempt to send communications until the credentials are corrected.**
 

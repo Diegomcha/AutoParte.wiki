@@ -2,7 +2,7 @@
 
 ---
 
-## 📃 Guides
+## 📃 Documentation
 
 - **[Deployment](https://github.com/Diegomcha/AutoParte/wiki/Deployment)**
 - **[Administration](https://github.com/Diegomcha/AutoParte/wiki/Administration)**
@@ -11,5 +11,5 @@
 
 ## ⚙️ Other
 
-- **[License](https://github.com/Diegomcha/AutoParte/blob/master/LICENSE)**
-- **[Third Party Notices](https://github.com/Diegomcha/AutoParte/wiki/Third-Party-Notices.md)**
+- **[License](https://github.com/Diegomcha/AutoParte/blob/main/LICENSE)**
+- **[Third Party Notices](https://github.com/Diegomcha/AutoParte/wiki/Third-Party-Notices)**
