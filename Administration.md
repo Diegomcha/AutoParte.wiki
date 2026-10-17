@@ -6,20 +6,20 @@ The administration panel allows the `admin` account to manage users, accommodati
 
 ## Accessing the panel
 
-To access the administration panel, sign in with an account that has administrator privileges.  
+To access the administration panel, sign in with an account that has administrator privileges.\
 Then, in the top-right corner of the interface, click the user profile icon and select `Administration mode` from the dropdown menu.
 
 ![Accessing the administration panel](images/administration/accessing.png)
 
 ## General tips
 
-- Use the rightmost column buttons to edit, delete, or perform other actions for a specific item.
-- Print pages using the browser's print function. Only the visible content will be printed.
-- Click on a column header to sort the table or move/resize columns as needed.
+*   Use the rightmost column buttons to edit, delete, or perform other actions for a specific item.
+*   Print pages using the browser's print function. Only the visible content will be printed.
+*   Click on a column header to sort the table or move/resize columns as needed.
 
 ## Employee management
 
-> [!NOTE]
+> \[!NOTE]
 > Each employee email address must be unique.
 
 From this panel, you can create, edit, delete, activate, deactivate, and restore the password of employees. Employees can also be assigned to different accommodations, they will only be able to operate within the scope of their assigned accommodations.
@@ -32,7 +32,7 @@ Deleting an employee, does not remove their associated [security logs](#security
 
 ## Accommodation management
 
-> [!NOTE]
+> \[!NOTE]
 > Each accommodation name and SES code must be unique.
 
 From this panel, you can create, edit, and delete accommodations. Employees can also be assigned to an accommodation from the edit view.
@@ -55,7 +55,7 @@ This screen shows the system accounts. From here, you can access the security lo
 
 ### Security
 
-> [!NOTE]
+> \[!NOTE]
 > Logs from deleted accounts remain visible.
 
 This screen shows the system's security logs. The logs can be filtered by account in the top-right area.
@@ -64,7 +64,7 @@ This screen shows the system's security logs. The logs can be filtered by accoun
 
 ### Communications
 
-> [!NOTE]
+> \[!NOTE]
 > Logs from deleted accommodations remain visible, but the corresponding accommodation and booking cannot be accessed from the log entry.
 
 This screen shows the SES communication logs. The logs can be filtered by accommodation in the top-right area.
@@ -79,49 +79,49 @@ This screen allows the administrator to configure the system settings. The confi
 
 ### SES credentials
 
-> [!TIP]
+> \[!TIP]
 > If any communication fails, check the [communications log](#communications) for the cause.
 
 This section allows administrators to update the credentials used to connect to the SES Web Services API.
 
 To obtain these follow the steps described in [Annex A](#annex-a-obtaining-ses-credentials).
 
-When credentials are changed, the system validates them automatically.  
+When credentials are changed, the system validates them automatically.\
 If validation fails, **the system will not attempt to send communications until the credentials are corrected.**
 
 ### Functionalities
 
 This section allows administrators to enable or disable system features. The available options are:
 
-- **Digital signature**:  
-  When enabled, self-check-in requires the guest to provide a digital signature. If disabled, booking exports can be used so guests can sign manually during check-in.
+*   **Digital signature**:\
+    When enabled, self-check-in requires the guest to provide a digital signature. If disabled, booking exports can be used so guests can sign manually during check-in.
 
-- **Manual reviews**:  
-  When enabled, each self-check-in requires employee verification before it is sent to SES. If disabled, the system sends the self-check-in automatically without manual review.
+*   **Manual reviews**:\
+    When enabled, each self-check-in requires employee verification before it is sent to SES. If disabled, the system sends the self-check-in automatically without manual review.
 
 ### Retention policies
 
-> [!NOTE]
-> If set to `0`, logs and communications are kept indefinitely.  
+> \[!NOTE]
+> If set to `0`, logs and communications are kept indefinitely.\
 > This is not recommended because it may increase storage usage and may not comply with applicable regulations.
 
 These values are expressed in days. Administrators can change them at any time, but it is recommended to keep the default ones unless there is a specific operational need, as these are intended to comply with applicable regulations (GDPR & RD 933/2021).
 
 The available retention settings are:
 
-- **Security log retention period**:  
-  Defines how long security logs are kept in the system.  
-  _The default is 365 days (1 year)._
+*   **Security log retention period**:\
+    Defines how long security logs are kept in the system.\
+    *The default is 365 days (1 year).*
 
-- **Booking retention period**:  
-  Defines how long booking data and its associated communications are kept in the system.  
-  _The default is 1095 days (3 years)._
+*   **Booking retention period**:\
+    Defines how long booking data and its associated communications are kept in the system.\
+    *The default is 1095 days (3 years).*
 
 ## Configuration variables
 
 The `app` service (backend + frontend) can be configured using environment variables or Docker secrets. The table below lists the available options, their Docker secret targets, and a brief description of each one.
 
-> [!NOTE]
+> \[!NOTE]
 > The Sentry configuration currently applies only to the backend service. The frontend service cannot yet be configured through this setting.
 
 | Variable                                    | Secret target                               | Required       | Default                    | Purpose                                                                                                                                                                                 |
@@ -142,18 +142,18 @@ The `app` service (backend + frontend) can be configured using environment varia
 
 <sup>3</sup>: The default Sentry configuration is set to the Sentry account of the developer. It is recommended to change it to your own Sentry account in production. No PII is sent by default.
 
----
+***
 
 ## Annex A: Obtaining SES credentials
 
-> [!IMPORTANT]
+> \[!IMPORTANT]
 > The SES username and password are different from the credentials used to access the platform with a digital certificate. They are specifically for automated communication.
 
 The credentials can be obtained by following these steps:
 
-1. Access the [Electronic Office](https://sede.interior.gob.es/portal/sede/tramites?idAgrupacion=18) of the Ministry of the Interior.
-2. Go to the section for `Access to the register of establishments and entities` and select **Access**.
-3. Open `My registered data` and review the information for your entity and accommodations.
-4. Activate the `Web Service (WS)` option for sending communications.
-5. Receive the WS credentials by email, including the SES username, password, landlord code, and establishment code(s).
-6. View or update the credentials later in the `User Web Service / Credentials` section.
+1.  Access the [Electronic Office](https://sede.interior.gob.es/portal/sede/tramites?idAgrupacion=18) of the Ministry of the Interior.
+2.  Go to the section for `Access to the register of establishments and entities` and select **Access**.
+3.  Open `My registered data` and review the information for your entity and accommodations.
+4.  Activate the `Web Service (WS)` option for sending communications.
+5.  Receive the WS credentials by email, including the SES username, password, landlord code, and establishment code(s).
+6.  View or update the credentials later in the `User Web Service / Credentials` section.
