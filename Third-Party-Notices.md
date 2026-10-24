@@ -1,46 +1,25 @@
-*Last updated: 2026-10-17 15:02:44 UTC*
+*Last updated: 2026-10-24 12:29:44 UTC*
 
 ## 1. Frontend (npm)
 
 | Package | Version | License |
 |---|---|---|
-| @babel/code-frame | 7.29.7 | MIT |
-| @babel/compat-data | 7.29.7 | MIT |
-| @babel/core | 7.29.7 | MIT |
-| @babel/generator | 7.29.8 | MIT |
-| @babel/helper-compilation-targets | 7.29.7 | MIT |
-| @babel/helper-globals | 7.29.7 | MIT |
-| @babel/helper-module-imports | 7.29.7 | MIT |
-| @babel/helper-module-transforms | 7.29.7 | MIT |
-| @babel/helper-string-parser | 7.29.7 | MIT |
-| @babel/helper-validator-identifier | 7.29.7 | MIT |
-| @babel/helper-validator-option | 7.29.7 | MIT |
-| @babel/helpers | 7.29.7 | MIT |
-| @babel/parser | 7.29.8 | MIT |
 | @babel/runtime | 7.29.7 | MIT |
-| @babel/template | 7.29.7 | MIT |
-| @babel/traverse | 7.29.8 | MIT |
-| @babel/types | 7.29.8 | MIT |
 | @floating-ui/core | 1.8.0 | MIT |
 | @floating-ui/dom | 1.8.0 | MIT |
 | @floating-ui/react-dom | 2.1.9 | MIT |
 | @floating-ui/react | 0.27.20 | MIT |
 | @floating-ui/utils | 0.2.12 | MIT |
-| @jridgewell/gen-mapping | 0.3.13 | MIT |
-| @jridgewell/remapping | 2.3.5 | MIT |
-| @jridgewell/resolve-uri | 3.1.2 | MIT |
-| @jridgewell/sourcemap-codec | 1.5.5 | MIT |
 | @jridgewell/sourcemap-codec | 1.6.0 | MIT |
-| @jridgewell/trace-mapping | 0.3.31 | MIT |
-| @mantine/code-highlight | 9.7.1 | MIT |
-| @mantine/core | 9.7.1 | MIT |
-| @mantine/dates | 9.7.1 | MIT |
-| @mantine/form | 9.7.1 | MIT |
-| @mantine/hooks | 9.7.1 | MIT |
-| @mantine/notifications | 9.7.1 | MIT |
-| @mantine/nprogress | 9.7.1 | MIT |
-| @mantine/schedule | 9.7.1 | MIT |
-| @mantine/store | 9.7.1 | MIT |
+| @mantine/code-highlight | 9.7.3 | MIT |
+| @mantine/core | 9.7.3 | MIT |
+| @mantine/dates | 9.7.3 | MIT |
+| @mantine/form | 9.7.3 | MIT |
+| @mantine/hooks | 9.7.3 | MIT |
+| @mantine/notifications | 9.7.3 | MIT |
+| @mantine/nprogress | 9.7.3 | MIT |
+| @mantine/schedule | 9.7.3 | MIT |
+| @mantine/store | 9.7.3 | MIT |
 | @noble/ciphers | 1.3.0 | MIT |
 | @noble/hashes | 1.8.0 | MIT |
 | @opentelemetry/api | 1.9.1 | Apache-2.0 |
@@ -62,28 +41,29 @@
 | @react-pdf/svg | 1.1.1 | MIT |
 | @react-pdf/textkit | 7.0.1 | MIT |
 | @react-pdf/types | 2.14.0 | MIT |
-| @react-router/node | 8.4.0 | MIT |
+| @react-router/node | 8.5.0 | MIT |
 | @remix-run/node-fetch-server | 0.14.1 | MIT |
 | @remix-run/route-pattern | 0.22.1 | MIT |
-| @sentry/browser-utils | 11.5.0 | MIT |
-| @sentry/browser | 11.5.0 | MIT |
-| @sentry/bundler-plugins | 11.5.0 | MIT |
-| @sentry/conventions | 0.26.0 | MIT |
-| @sentry/core | 11.5.0 | MIT |
-| @sentry/feedback | 11.5.0 | MIT |
-| @sentry/node | 11.5.0 | MIT |
-| @sentry/opentelemetry | 11.5.0 | MIT |
-| @sentry/react-router | 11.5.0 | MIT |
-| @sentry/react | 11.5.0 | MIT |
-| @sentry/replay-canvas | 11.5.0 | MIT |
-| @sentry/replay | 11.5.0 | MIT |
-| @sentry/server-runtime-injection | 11.5.0 | MIT |
-| @sentry/server-utils | 11.5.0 | MIT |
+| @sentry/browser-utils | 11.9.0 | MIT |
+| @sentry/browser | 11.9.0 | MIT |
+| @sentry/bundler-plugins | 11.9.0 | MIT |
+| @sentry/conventions | 0.27.0 | MIT |
+| @sentry/core | 11.9.0 | MIT |
+| @sentry/feedback | 11.9.0 | MIT |
+| @sentry/node | 11.9.0 | MIT |
+| @sentry/opentelemetry | 11.9.0 | MIT |
+| @sentry/react-router | 11.9.0 | MIT |
+| @sentry/react | 11.9.0 | MIT |
+| @sentry/replay-canvas | 11.9.0 | MIT |
+| @sentry/replay | 11.9.0 | MIT |
+| @sentry/server-runtime-injection | 11.9.0 | MIT |
+| @sentry/server-utils | 11.9.0 | MIT |
 | @shivantra/react-web-camera | 1.2.0 | MIT |
 | @standard-schema/spec | 1.1.0 | MIT |
 | @swc/helpers | 0.5.23 | Apache-2.0 |
-| @tanstack/query-core | 5.104.1 | MIT |
-| @tanstack/react-query | 5.104.1 | MIT |
+| @tanstack/query-core | 5.104.5 | MIT |
+| @tanstack/react-query | 5.104.5 | MIT |
+| @types/react-dom | 19.3.0 | MIT |
 | @types/react | 19.3.0 | MIT |
 | @uiw/react-signature | 1.3.5 | MIT |
 | @zxcvbn-ts/core | 4.2.0 | MIT |
@@ -95,38 +75,30 @@
 | balanced-match | 4.0.4 | MIT |
 | base64-js | 0.0.8 | MIT |
 | base64-js | 1.5.1 | MIT |
-| baseline-browser-mapping | 2.11.19 | Apache-2.0 |
 | bidi-js | 1.0.3 | MIT |
 | brace-expansion | 5.0.9 | MIT |
 | brotli | 1.3.3 | MIT |
-| browserslist | 4.28.8 | MIT |
-| caniuse-lite | 1.0.30001810 | CC-BY-4.0 |
 | classnames | 2.5.1 | MIT |
 | clone | 2.1.2 | MIT |
 | clsx | 2.1.1 | MIT |
 | color-name | 2.1.1 | MIT |
 | color-string | 2.1.4 | MIT |
-| convert-source-map | 2.0.0 | MIT |
 | cookie-es | 3.1.1 | MIT |
 | country-flag-emoji-polyfill | 0.1.10 | MIT |
 | country-flag-icons | 1.6.20 | MIT |
 | csstype | 3.2.3 | MIT |
 | dayjs | 1.11.23 | MIT |
-| debug | 4.4.3 | MIT |
 | detect-node-es | 1.1.0 | MIT |
 | dfa | 1.2.0 | MIT |
 | diacritics | 1.3.0 | MIT |
 | dom-helpers | 5.2.1 | MIT |
 | dotenv | 17.4.2 | BSD-2-Clause |
-| electron-to-chromium | 1.5.413 | ISC |
 | emoji-regex-xs | 1.0.0 | MIT |
-| escalade | 3.2.0 | MIT |
 | events | 3.3.0 | MIT |
 | fast-deep-equal | 3.1.3 | MIT |
 | fastest-levenshtein | 1.0.16 | MIT |
 | fflate | 0.8.3 | MIT |
 | fontkit | 2.0.4 | MIT |
-| gensync | 1.0.0-beta.2 | MIT |
 | get-nonce | 1.0.1 | MIT |
 | glob | 13.0.6 | BlueOak-1.0.0 |
 | has-flag | 4.0.0 | MIT |
@@ -136,9 +108,9 @@
 | html-to-image | 1.11.13 | MIT |
 | hyphen | 1.6.6 | ISC |
 | i18n-iso-countries | 7.14.0 | MIT |
-| i18next-browser-languagedetector | 8.2.1 | MIT |
+| i18next-browser-languagedetector | 8.2.2 | MIT |
 | i18next-resources-to-backend | 1.2.3 | MIT |
-| i18next | 26.4.2 | MIT |
+| i18next | 26.5.10 | MIT |
 | inherits | 2.0.4 | ISC |
 | input-format | 0.3.14 | MIT |
 | is-url | 1.2.4 | MIT |
@@ -146,8 +118,6 @@
 | jay-peg | 1.1.1 | MIT |
 | js-cookie | 3.0.8 | MIT |
 | js-tokens | 4.0.0 | MIT |
-| jsesc | 3.1.0 | MIT |
-| json5 | 2.2.3 | MIT |
 | klona | 2.0.6 | MIT |
 | libphonenumber-js | 1.13.11 | MIT |
 | libphonenumber-js | 1.13.15 | MIT |
@@ -155,14 +125,11 @@
 | lodash | 4.18.1 | MIT |
 | loose-envify | 1.4.0 | MIT |
 | lru-cache | 11.5.2 | BlueOak-1.0.0 |
-| lru-cache | 5.1.1 | ISC |
-| magic-string | 1.3.1 | MIT |
+| magic-string | 1.4.3 | MIT |
 | mantine-datatable | 9.4.0 | MIT |
 | media-engine | 2.0.0 | MIT |
 | minimatch | 10.2.6 | BlueOak-1.0.0 |
 | minipass | 7.1.3 | BlueOak-1.0.0 |
-| ms | 2.1.3 | MIT |
-| node-releases | 2.0.53 | MIT |
 | normalize-svg-path | 1.1.0 | MIT |
 | object-assign | 4.1.1 | MIT |
 | openapi-fetch | 0.17.0 | MIT |
@@ -173,28 +140,26 @@
 | path-scurry | 2.0.2 | BlueOak-1.0.0 |
 | pdfkit | 0.20.1 | MIT |
 | perfect-freehand | 1.2.3 | MIT |
-| picocolors | 1.1.1 | ISC |
 | png-js | 2.0.0 | MIT\* |
 | postcss-value-parser | 4.2.0 | MIT |
 | prop-types | 15.8.1 | MIT |
 | queue | 6.0.2 | MIT |
-| react-dom | 19.3.0 | MIT |
-| react-i18next | 17.0.16 | MIT |
+| react-dom | 19.3.1 | MIT |
+| react-i18next | 17.1.7 | MIT |
 | react-is | 16.13.1 | MIT |
 | react-number-format | 5.4.5 | MIT |
 | react-phone-number-input | 3.4.18 | MIT |
 | react-remove-scroll-bar | 2.3.8 | MIT |
 | react-remove-scroll | 2.7.2 | MIT |
-| react-router | 8.4.0 | MIT |
+| react-router | 8.5.0 | MIT |
 | react-style-singleton | 2.2.3 | MIT |
 | react-transition-group | 4.4.5 | BSD-3-Clause |
-| react | 19.3.0 | MIT |
+| react | 19.3.1 | MIT |
 | require-from-string | 2.0.2 | MIT |
 | restructure | 3.0.2 | MIT |
 | rrule | 2.8.1 | BSD-3-Clause |
 | scheduler | 0.25.0-rc-603e6108-20241029 | MIT |
 | scheduler | 0.28.0 | MIT |
-| semver | 6.3.1 | ISC |
 | sentry | 0.44.1 | Apache\* |
 | sentry | 0.45.0 | Apache\* |
 | supports-color | 8.1.1 | MIT |
@@ -207,13 +172,11 @@
 | typescript | 6.0.3 | Apache-2.0 |
 | unicode-properties | 1.4.1 | MIT |
 | unicode-trie | 2.0.0 | MIT |
-| update-browserslist-db | 1.3.1 | MIT |
 | use-callback-ref | 1.3.3 | MIT |
 | use-sidecar | 1.1.3 | MIT |
 | use-sync-external-store | 1.6.0 | MIT |
-| uuid | 14.0.2 | MIT |
+| uuid | 14.0.3 | MIT |
 | web-vitals | 6.2.3 | Apache-2.0 |
-| yallist | 3.1.1 | ISC |
 | yoga-layout | 3.2.1 | MIT |
 
 ## 2. OCR (pip)
@@ -224,26 +187,28 @@
 | annotated-doc | 0.0.5 | MIT |
 | annotated-types | 0.8.0 | MIT |
 | anyio | 4.15.1 | MIT |
-| autoparte-ocr | 0.1.dev1+g30b73b9a0 | GPL-3.0-or-later |
-| certifi | 2026.7.22 | Mozilla Public License 2.0 (MPL 2.0) |
+| autoparte-ocr | 0.1.dev1+ga8d4a2982 | GPL-3.0-or-later |
+| certifi | 2026.10.23 | Mozilla Public License 2.0 (MPL 2.0) |
 | charset-normalizer | 3.5.2 | MIT |
 | click | 8.5.0 | BSD-3-Clause |
 | colorlog | 6.12.0 | MIT License |
-| coverage | 7.16.2 | Apache-2.0 |
+| coverage | 7.17.0 | Apache-2.0 |
 | detect-installer | 0.2.1 | 0BSD |
 | dnspython | 2.9.0 | ISC |
 | email-validator | 2.3.0 | The Unlicense (Unlicense) |
-| fastapi | 0.143.0 | MIT |
+| fastapi | 0.162.0 | MIT |
 | fastapi-cli | 0.0.32 | MIT |
 | fastapi-cloud-cli | 0.26.0 | MIT License |
 | fastar | 0.12.0 | MIT |
 | flatbuffers | 25.12.19 | Apache Software License |
-| googleapis-common-protos | 1.75.5 | Apache-2.0 |
-| granian | 2.8.4 | BSD License |
+| googleapis-common-protos | 1.76.0 | Apache-2.0 |
+| granian | 2.8.5 | BSD License |
 | h11 | 0.16.0 | MIT License |
 | httpcore | 1.0.9 | BSD-3-Clause |
+| httpcore2 | 2.16.0 | BSD-3-Clause |
 | httptools | 0.9.0 | MIT |
 | httpx | 0.28.1 | BSD License |
+| httpx2 | 2.16.0 | BSD-3-Clause |
 | idna | 3.20 | BSD-3-Clause |
 | iniconfig | 2.3.1 | MIT |
 | Jinja2 | 3.1.6 | BSD License |
@@ -265,13 +230,13 @@
 | opentelemetry-sdk | 1.45.1 | Apache-2.0 |
 | opentelemetry-semantic-conventions | 0.66b1 | Apache-2.0 |
 | packaging | 26.3 | Apache-2.0 OR BSD-2-Clause |
-| pillow | 12.3.0 | MIT-CMU |
-| pluggy | 1.6.0 | MIT License |
+| pillow | 13.0.0 | MIT-CMU |
+| pluggy | 1.7.0 | MIT License |
 | protobuf | 7.36.2 | 3-Clause BSD License |
 | pyclipper | 1.4.0 | MIT License |
 | pydantic | 2.14.1 | MIT |
 | pydantic-extra-types | 2.11.1 | MIT |
-| pydantic-settings | 2.15.0 | MIT |
+| pydantic-settings | 2.16.1 | MIT |
 | pydantic\_core | 2.50.1 | MIT |
 | Pygments | 2.21.0 | BSD-2-Clause |
 | pytest | 9.1.1 | MIT |
@@ -284,12 +249,13 @@
 | rich | 15.0.0 | MIT License |
 | rich-toolkit | 0.20.6 | MIT |
 | rignore | 0.8.1 | MIT |
-| sentry-sdk | 2.72.0 | MIT |
+| sentry-sdk | 2.73.0 | MIT |
 | shapely | 2.2.0 | BSD-3-Clause |
 | shellingham | 1.5.4 | ISC License (ISCL) |
 | six | 1.17.0 | MIT License |
-| starlette | 1.7.0 | BSD-3-Clause |
+| starlette | 1.9.0 | BSD-3-Clause |
 | tqdm | 4.70.1 | MPL-2.0 AND MIT |
+| truststore | 0.10.5 | MIT |
 | typer | 0.27.3 | MIT |
 | typing-inspection | 0.4.4 | MIT |
 | typing\_extensions | 4.16.0 | PSF-2.0 |
@@ -297,7 +263,7 @@
 | uvicorn | 0.54.0 | BSD-3-Clause |
 | uvloop | 0.23.0 | Apache Software License; MIT License |
 | watchfiles | 1.3.0 | MIT License |
-| websockets | 17.2 | BSD-3-Clause |
+| websockets | 17.3 | BSD-3-Clause |
 
 ## 3. Backend (mvn)
 
@@ -307,10 +273,10 @@
 | Logback Core Module | 1.5.38 | (EPL-2.0) (LGPL-2.1-only) |
 | ClassMate | 1.7.3 | (Apache License, Version 2.0) |
 | Jackson-annotations | 2.21 | (The Apache Software License, Version 2.0) |
-| Jackson-core | 2.21.5 | (The Apache Software License, Version 2.0) |
-| jackson-databind | 2.21.5 | (The Apache Software License, Version 2.0) |
-| Jackson-dataformat-YAML | 2.21.5 | (The Apache Software License, Version 2.0) |
-| Jackson datatype: JSR310 | 2.21.5 | (The Apache Software License, Version 2.0) |
+| Jackson-core | 2.21.7 | (The Apache Software License, Version 2.0) |
+| jackson-databind | 2.21.7 | (The Apache Software License, Version 2.0) |
+| Jackson-dataformat-YAML | 2.21.7 | (The Apache Software License, Version 2.0) |
+| Jackson datatype: JSR310 | 2.21.7 | (The Apache Software License, Version 2.0) |
 | Java UUID Generator | 5.2.0 | (The Apache Software License, Version 2.0) |
 | docker-java-api | 3.7.1 | (The Apache Software License, Version 2.0) |
 | docker-java-transport | 3.7.1 | (The Apache Software License, Version 2.0) |
@@ -324,11 +290,11 @@
 | Apache Commons Codec | 1.21.0 | (Apache-2.0) |
 | Apache Commons IO | 2.22.0 | (Apache-2.0) |
 | Apache Commons Logging | 1.3.6 | (Apache-2.0) |
-| micrometer-commons | 1.17.1 | (The Apache Software License, Version 2.0) |
-| micrometer-core | 1.17.1 | (The Apache Software License, Version 2.0) |
-| micrometer-jakarta9 | 1.17.1 | (The Apache Software License, Version 2.0) |
-| micrometer-observation | 1.17.1 | (The Apache Software License, Version 2.0) |
-| micrometer-observation-test | 1.17.1 | (The Apache Software License, Version 2.0) |
+| micrometer-commons | 1.17.2 | (The Apache Software License, Version 2.0) |
+| micrometer-core | 1.17.2 | (The Apache Software License, Version 2.0) |
+| micrometer-jakarta9 | 1.17.2 | (The Apache Software License, Version 2.0) |
+| micrometer-observation | 1.17.2 | (The Apache Software License, Version 2.0) |
+| micrometer-observation-test | 1.17.2 | (The Apache Software License, Version 2.0) |
 | Sentry SDK | 8.60.0 | (MIT) |
 | Sentry SDK (sentry-async-profiler) | 8.60.0 | (MIT) |
 | Sentry SDK (sentry-jdbc) | 8.60.0 | (MIT) |
@@ -350,8 +316,8 @@
 | Jakarta XML Binding API | 4.0.5 | (Eclipse Distribution License - v 1.0) |
 | Jakarta SOAP with Attachments API | 3.0.2 | (Eclipse Distribution License - v 1.0) |
 | Jakarta XML Web Services API | 4.0.3 | (Eclipse Distribution License - v 1.0) |
-| Byte Buddy (without dependencies) | 1.18.11 | (Apache License, Version 2.0) |
-| Byte Buddy agent | 1.18.11 | (Apache License, Version 2.0) |
+| Byte Buddy (without dependencies) | 1.18.15 | (Apache License, Version 2.0) |
+| Byte Buddy agent | 1.18.15 | (Apache License, Version 2.0) |
 | Java Native Access | 5.18.1 | (Apache-2.0) (LGPL-2.1-or-later) |
 | ASM based accessors helper used by json-smart | 2.6.0 | (The Apache Software License, Version 2.0) |
 | JSON Small and Fast Parser | 2.6.0 | (The Apache Software License, Version 2.0) |
@@ -359,15 +325,15 @@
 | Apache Commons Compress | 1.28.0 | (Apache-2.0) |
 | Apache Commons Lang | 3.20.0 | (Apache-2.0) |
 | Apache Commons Text | 1.15.0 | (Apache-2.0) |
-| Apache HttpClient | 5.6.4 | (Apache License, Version 2.0) |
-| Apache HttpComponents Core HTTP/1.1 | 5.4.3 | (Apache License, Version 2.0) |
-| Apache HttpComponents Core HTTP/2 | 5.4.3 | (Apache License, Version 2.0) |
+| Apache HttpClient | 5.6.5 | (Apache License, Version 2.0) |
+| Apache HttpComponents Core HTTP/1.1 | 5.4.4 | (Apache License, Version 2.0) |
+| Apache HttpComponents Core HTTP/2 | 5.4.4 | (Apache License, Version 2.0) |
 | Apache Log4j API | 2.25.5 | (Apache-2.0) |
 | Log4j API to SLF4J Adapter | 2.25.5 | (Apache-2.0) |
 | Apache Tika core | 4.1.0 | (Apache-2.0) |
-| tomcat-embed-core | 11.0.24 | (Apache License, Version 2.0) |
-| tomcat-embed-el | 11.0.24 | (Apache License, Version 2.0) |
-| tomcat-embed-websocket | 11.0.24 | (Apache License, Version 2.0) |
+| tomcat-embed-core | 11.0.27 | (Apache License, Version 2.0) |
+| tomcat-embed-el | 11.0.27 | (Apache License, Version 2.0) |
+| tomcat-embed-websocket | 11.0.27 | (Apache License, Version 2.0) |
 | org.apiguardian:apiguardian-api | 1.1.2 | (The Apache License, Version 2.0) |
 | AspectJ Weaver | 1.9.25.1 | (Eclipse Public License - v 2.0) |
 | AssertJ Core | 3.27.7 | (Apache-2.0) |
@@ -385,9 +351,9 @@
 | TXW2 Runtime | 4.0.9 | (Eclipse Distribution License - v 1.0) |
 | Hamcrest | 3.0 | (BSD-3-Clause) |
 | HdrHistogram | 2.2.2 | (BSD-2-Clause) (Public Domain, per Creative Commons CC0) |
-| Hibernate Models | 1.1.1 | (Apache License Version 2.0) |
-| Hibernate ORM - hibernate-core | 7.4.5.Final | (Apache License, Version 2.0) |
-| Hibernate Validator Engine | 9.1.3.Final | (Apache License 2.0) |
+| Hibernate Models | 1.1.2 | (Apache License Version 2.0) |
+| Hibernate ORM - hibernate-core | 7.4.13.Final | (Apache License, Version 2.0) |
+| Hibernate Validator Engine | 9.1.5.Final | (Apache License 2.0) |
 | JBoss Logging 3 | 3.6.3.Final | (Apache License 2.0) |
 | JetBrains Java Annotations | 17.0.0 | (The Apache Software License, Version 2.0) |
 | JSpecify annotations | 1.0.1 | (The Apache License, Version 2.0) |
@@ -404,119 +370,119 @@
 | Objenesis | 3.3 | (Apache License, Version 2.0) |
 | org.opentest4j:opentest4j | 1.3.0 | (The Apache License, Version 2.0) |
 | asm | 9.7.1 | (BSD-3-Clause) |
-| PostgreSQL JDBC Driver | 42.7.13 | (BSD-2-Clause) |
-| Project Lombok | 1.18.46 | (The MIT License) |
+| PostgreSQL JDBC Driver | 42.7.14 | (BSD-2-Clause) |
+| Project Lombok | 1.18.48 | (The MIT License) |
 | Lombok Mapstruct Binding | 0.2.0 | (The MIT License) |
 | Duct Tape | 1.0.8 | (MIT) |
 | JSONassert | 1.5.3 | (The Apache Software License, Version 2.0) |
-| JUL to SLF4J bridge | 2.0.18 | (MIT) |
-| SLF4J API Module | 2.0.18 | (MIT) |
+| JUL to SLF4J bridge | 2.0.20 | (MIT) |
+| SLF4J API Module | 2.0.20 | (MIT) |
 | springdoc-openapi-starter-common | 3.1.1 | (The Apache License, Version 2.0) |
 | springdoc-openapi-starter-webmvc-api | 3.1.1 | (The Apache License, Version 2.0) |
 | springdoc-openapi-starter-webmvc-ui | 3.1.1 | (The Apache License, Version 2.0) |
-| Spring AOP | 7.0.9 | (Apache License, Version 2.0) |
-| Spring Aspects | 7.0.9 | (Apache License, Version 2.0) |
-| Spring Beans | 7.0.9 | (Apache License, Version 2.0) |
-| Spring Context | 7.0.9 | (Apache License, Version 2.0) |
-| Spring Context Support | 7.0.9 | (Apache License, Version 2.0) |
-| Spring Core | 7.0.9 | (Apache License, Version 2.0) |
-| Spring Expression Language (SpEL) | 7.0.9 | (Apache License, Version 2.0) |
-| Spring JDBC | 7.0.9 | (Apache License, Version 2.0) |
-| Spring Object/Relational Mapping | 7.0.9 | (Apache License, Version 2.0) |
-| Spring Object/XML Marshalling | 7.0.9 | (Apache License, Version 2.0) |
-| Spring TestContext Framework | 7.0.9 | (Apache License, Version 2.0) |
-| Spring Transaction | 7.0.9 | (Apache License, Version 2.0) |
-| Spring Web | 7.0.9 | (Apache License, Version 2.0) |
-| Spring Web MVC | 7.0.9 | (Apache License, Version 2.0) |
-| spring-boot | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-actuator | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-actuator-autoconfigure | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-autoconfigure | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-data-commons | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-data-jpa | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-data-jpa-test | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-devtools | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-docker-compose | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-flyway | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-health | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-hibernate | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-http-client | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-http-converter | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-jackson | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-jdbc | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-jdbc-test | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-jpa | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-jpa-test | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-mail | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-micrometer-metrics | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-micrometer-metrics-test | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-micrometer-observation | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-persistence | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-resttestclient | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-security | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-security-test | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-servlet | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-sql | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-starter | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-starter-actuator | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-starter-actuator-test | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-starter-data-jpa | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-starter-data-jpa-test | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-starter-flyway | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-starter-flyway-test | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-starter-jackson | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-starter-jackson-test | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-starter-jdbc | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-starter-jdbc-test | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-starter-logging | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-starter-mail | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-starter-mail-test | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-starter-micrometer-metrics | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-starter-micrometer-metrics-test | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-starter-security | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-starter-security-test | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-starter-test | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-starter-tomcat | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-starter-tomcat-runtime | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-starter-validation | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-starter-validation-test | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-starter-webmvc | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-starter-webmvc-test | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-starter-webservices | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-starter-webservices-test | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-test | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-test-autoconfigure | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-testcontainers | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-tomcat | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-transaction | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-validation | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-web-server | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-webmvc | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-webmvc-test | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-webservices | 4.1.1 | (Apache License, Version 2.0) |
-| spring-boot-webservices-test | 4.1.1 | (Apache License, Version 2.0) |
-| Spring Data Core | 4.1.1 | (Apache License, Version 2.0) |
-| Spring Data JPA | 4.1.1 | (Apache License, Version 2.0) |
-| spring-security-config | 7.1.1 | (Apache License, Version 2.0) |
-| spring-security-core | 7.1.1 | (Apache License, Version 2.0) |
-| spring-security-crypto | 7.1.1 | (Apache License, Version 2.0) |
-| spring-security-test | 7.1.1 | (Apache License, Version 2.0) |
-| spring-security-web | 7.1.1 | (Apache License, Version 2.0) |
-| spring-ws-core | 5.0.2 | (The Apache License, Version 2.0) |
-| spring-ws-test | 5.0.2 | (The Apache License, Version 2.0) |
-| spring-xml | 5.0.2 | (The Apache License, Version 2.0) |
+| Spring AOP | 7.0.10 | (Apache License, Version 2.0) |
+| Spring Aspects | 7.0.10 | (Apache License, Version 2.0) |
+| Spring Beans | 7.0.10 | (Apache License, Version 2.0) |
+| Spring Context | 7.0.10 | (Apache License, Version 2.0) |
+| Spring Context Support | 7.0.10 | (Apache License, Version 2.0) |
+| Spring Core | 7.0.10 | (Apache License, Version 2.0) |
+| Spring Expression Language (SpEL) | 7.0.10 | (Apache License, Version 2.0) |
+| Spring JDBC | 7.0.10 | (Apache License, Version 2.0) |
+| Spring Object/Relational Mapping | 7.0.10 | (Apache License, Version 2.0) |
+| Spring Object/XML Marshalling | 7.0.10 | (Apache License, Version 2.0) |
+| Spring TestContext Framework | 7.0.10 | (Apache License, Version 2.0) |
+| Spring Transaction | 7.0.10 | (Apache License, Version 2.0) |
+| Spring Web | 7.0.10 | (Apache License, Version 2.0) |
+| Spring Web MVC | 7.0.10 | (Apache License, Version 2.0) |
+| spring-boot | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-actuator | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-actuator-autoconfigure | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-autoconfigure | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-data-commons | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-data-jpa | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-data-jpa-test | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-devtools | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-docker-compose | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-flyway | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-health | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-hibernate | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-http-client | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-http-converter | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-jackson | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-jdbc | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-jdbc-test | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-jpa | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-jpa-test | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-mail | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-micrometer-metrics | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-micrometer-metrics-test | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-micrometer-observation | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-persistence | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-resttestclient | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-security | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-security-test | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-servlet | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-sql | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-starter | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-starter-actuator | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-starter-actuator-test | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-starter-data-jpa | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-starter-data-jpa-test | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-starter-flyway | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-starter-flyway-test | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-starter-jackson | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-starter-jackson-test | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-starter-jdbc | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-starter-jdbc-test | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-starter-logging | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-starter-mail | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-starter-mail-test | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-starter-micrometer-metrics | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-starter-micrometer-metrics-test | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-starter-security | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-starter-security-test | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-starter-test | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-starter-tomcat | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-starter-tomcat-runtime | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-starter-validation | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-starter-validation-test | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-starter-webmvc | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-starter-webmvc-test | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-starter-webservices | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-starter-webservices-test | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-test | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-test-autoconfigure | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-testcontainers | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-tomcat | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-transaction | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-validation | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-web-server | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-webmvc | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-webmvc-test | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-webservices | 4.1.2 | (Apache License, Version 2.0) |
+| spring-boot-webservices-test | 4.1.2 | (Apache License, Version 2.0) |
+| Spring Data Core | 4.1.2 | (Apache License, Version 2.0) |
+| Spring Data JPA | 4.1.2 | (Apache License, Version 2.0) |
+| spring-security-config | 7.1.2 | (Apache License, Version 2.0) |
+| spring-security-core | 7.1.2 | (Apache License, Version 2.0) |
+| spring-security-crypto | 7.1.2 | (Apache License, Version 2.0) |
+| spring-security-test | 7.1.2 | (Apache License, Version 2.0) |
+| spring-security-web | 7.1.2 | (Apache License, Version 2.0) |
+| spring-ws-core | 5.0.3 | (Apache License, Version 2.0) |
+| spring-ws-test | 5.0.3 | (Apache License, Version 2.0) |
+| spring-xml | 5.0.3 | (Apache License, Version 2.0) |
 | Testcontainers Core | 2.0.5 | (MIT) |
 | Testcontainers :: Database-Commons | 2.0.5 | (MIT) |
 | Testcontainers :: JDBC | 2.0.5 | (MIT) |
 | Testcontainers :: JUnit Jupiter Extension | 2.0.5 | (MIT) |
 | Testcontainers :: JDBC :: PostgreSQL | 2.0.5 | (MIT) |
 | Swagger UI | 5.32.14 | (Apache-2.0) |
-| webjars-locator-lite | 1.1.4 | (MIT) |
+| webjars-locator-lite | 1.1.5 | (MIT) |
 | org.xmlunit:xmlunit-core | 2.11.0 | (The Apache Software License, Version 2.0) |
 | org.xmlunit:xmlunit-placeholders | 2.11.0 | (The Apache Software License, Version 2.0) |
 | SnakeYAML | 2.6 | (Apache License, Version 2.0) |
 | p6spy | 3.9.1 | (The Apache Software License, Version 2.0) |
-| Jackson-core | 3.1.5 | (The Apache Software License, Version 2.0) |
-| jackson-databind | 3.1.5 | (The Apache Software License, Version 2.0) |
+| Jackson-core | 3.1.7 | (The Apache Software License, Version 2.0) |
+| jackson-databind | 3.1.7 | (The Apache Software License, Version 2.0) |
 | async-profiler | 4.4 | (Apache License Version 2.0) |
 | async-profiler (jfr-converter) | 4.4 | (Apache License Version 2.0) |
