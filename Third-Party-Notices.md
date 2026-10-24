@@ -1,10 +1,10 @@
-*Last updated: 2026-10-24 23:37:20 UTC*
+*Last updated: 2026-10-24 23:55:25 UTC*
 
 ## 1. Frontend (npm)
 
 | Package | Version | License |
 |---|---|---|
-| @babel/runtime | 7.29.7 | MIT |
+| @babel/runtime | 7.29.10 | MIT |
 | @floating-ui/core | 1.8.0 | MIT |
 | @floating-ui/dom | 1.8.0 | MIT |
 | @floating-ui/react-dom | 2.1.9 | MIT |
@@ -22,7 +22,7 @@
 | @mantine/store | 9.7.3 | MIT |
 | @noble/ciphers | 1.3.0 | MIT |
 | @noble/hashes | 1.8.0 | MIT |
-| @opentelemetry/api | 1.9.1 | Apache-2.0 |
+| @opentelemetry/api | 1.10.0 | Apache-2.0 |
 | @oxc-parser/binding-linux-x64-gnu | 0.152.0 | MIT |
 | @oxc-parser/binding-linux-x64-musl | 0.152.0 | MIT |
 | @oxc-project/types | 0.152.0 | MIT |
@@ -42,7 +42,7 @@
 | @react-pdf/textkit | 7.0.1 | MIT |
 | @react-pdf/types | 2.14.0 | MIT |
 | @react-router/node | 8.5.0 | MIT |
-| @remix-run/node-fetch-server | 0.14.1 | MIT |
+| @remix-run/node-fetch-server | 0.14.2 | MIT |
 | @remix-run/route-pattern | 0.22.1 | MIT |
 | @sentry/browser-utils | 11.9.0 | MIT |
 | @sentry/browser | 11.9.0 | MIT |
@@ -75,8 +75,8 @@
 | balanced-match | 4.0.4 | MIT |
 | base64-js | 0.0.8 | MIT |
 | base64-js | 1.5.1 | MIT |
-| bidi-js | 1.0.3 | MIT |
-| brace-expansion | 5.0.9 | MIT |
+| bidi-js | 1.1.0 | MIT |
+| brace-expansion | 5.0.12 | MIT |
 | brotli | 1.3.3 | MIT |
 | classnames | 2.5.1 | MIT |
 | clone | 2.1.2 | MIT |
@@ -119,12 +119,11 @@
 | js-cookie | 3.0.8 | MIT |
 | js-tokens | 4.0.0 | MIT |
 | klona | 2.0.6 | MIT |
-| libphonenumber-js | 1.13.11 | MIT |
 | libphonenumber-js | 1.13.15 | MIT |
 | linebreak | 1.1.0 | MIT |
 | lodash | 4.18.1 | MIT |
 | loose-envify | 1.4.0 | MIT |
-| lru-cache | 11.5.2 | BlueOak-1.0.0 |
+| lru-cache | 11.5.3 | BlueOak-1.0.0 |
 | magic-string | 1.4.3 | MIT |
 | mantine-datatable | 9.4.0 | MIT |
 | media-engine | 2.0.0 | MIT |
@@ -145,7 +144,7 @@
 | prop-types | 15.8.1 | MIT |
 | queue | 6.0.2 | MIT |
 | react-dom | 19.3.1 | MIT |
-| react-i18next | 17.1.7 | MIT |
+| react-i18next | 17.1.8 | MIT |
 | react-is | 16.13.1 | MIT |
 | react-number-format | 5.4.5 | MIT |
 | react-phone-number-input | 3.4.18 | MIT |
@@ -164,7 +163,7 @@
 | sentry | 0.45.0 | Apache\* |
 | supports-color | 8.1.1 | MIT |
 | svg-arc-to-cubic-bezier | 3.2.0 | ISC |
-| tabbable | 6.5.0 | MIT |
+| tabbable | 6.5.1 | MIT |
 | tagged-tag | 1.0.0 | MIT |
 | tiny-inflate | 1.0.3 | MIT |
 | tslib | 2.8.1 | 0BSD |
@@ -174,7 +173,7 @@
 | unicode-trie | 2.0.0 | MIT |
 | use-callback-ref | 1.3.3 | MIT |
 | use-sidecar | 1.1.3 | MIT |
-| use-sync-external-store | 1.6.0 | MIT |
+| use-sync-external-store | 1.7.0 | MIT |
 | uuid | 14.0.3 | MIT |
 | web-vitals | 6.2.3 | Apache-2.0 |
 | yoga-layout | 3.2.1 | MIT |
@@ -187,7 +186,7 @@
 | annotated-doc | 0.0.5 | MIT |
 | annotated-types | 0.8.0 | MIT |
 | anyio | 4.15.1 | MIT |
-| autoparte-ocr | 0.1.dev1+g7446e96bc | GPL-3.0-or-later |
+| autoparte-ocr | 0.1.dev1+g800852151 | GPL-3.0-or-later |
 | certifi | 2026.10.23 | Mozilla Public License 2.0 (MPL 2.0) |
 | charset-normalizer | 3.5.2 | MIT |
 | click | 8.5.0 | BSD-3-Clause |
