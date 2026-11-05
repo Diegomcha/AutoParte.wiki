@@ -91,7 +91,7 @@ The backend is available on port `8080`. Its OpenAPI documentation is available 
 Run the backend test suite from IntelliJ IDEA or with Maven:
 
 ```bash
-./mvnw test
+./mvnw verify
 ```
 
 ## 4. Frontend development
