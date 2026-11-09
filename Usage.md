@@ -409,13 +409,13 @@ This section outlines the guest self-check-in workflow, enabling staff to suppor
 > 1. **Completed signature list** — Confirms all guests have signed.
 > 2. **Submission button** — Submits guest data and signatures to the accommodation.
 
-# 4. Completion
+## 4. Completion
 
 Confirmation screen indicating successful completion of the self-check-in process. Guests may now exit the application.
 
 ![Completion](images/usage/a_self_check_in/4_completion.png)
 
-## Annex B: Booking Lifecycle
+# Annex B: Booking Lifecycle
 
 The diagram below illustrates the lifecycle of a booking, showing its various states (color-coded by status) and the available actions represented as directed arrows between states.
 
