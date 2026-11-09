@@ -6,7 +6,7 @@
 
 - **[🚀 Despliegue](https://github.com/Diegomcha/AutoParte/wiki/Deployment-es-ES)**
 - **[⚙️ Administración](https://github.com/Diegomcha/AutoParte/wiki/Administration-es-ES)**
-- **[📖 Manual de usuario](https://github.com/Diegomcha/AutoParte/wiki/User-manual-es-ES)**
+- **[📖 Guía de uso](https://github.com/Diegomcha/AutoParte/wiki/Usage-es-ES)**
 - **[🏗️ Desarrollo](https://github.com/Diegomcha/AutoParte/wiki/Development-es-ES)**
 
 ## Otros
