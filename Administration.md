@@ -13,9 +13,9 @@ Then, in the top-right corner of the interface, click the user profile icon and 
 
 ## General tips
 
-*   Use the rightmost column buttons to edit, delete, or perform other actions for a specific item.
-*   Print pages using the browser's print function. Only the visible content will be printed.
-*   Click on a column header to sort the table or move/resize columns as needed.
+- Use the rightmost column buttons to edit, delete, or perform other actions for a specific item.
+- Print pages using the browser's print function. Only the visible content will be printed.
+- Click on a column header to sort the table or move/resize columns as needed.
 
 ## Employee management
 
@@ -93,11 +93,11 @@ If validation fails, **the system will not attempt to send communications until 
 
 This section allows administrators to enable or disable system features. The available options are:
 
-*   **Digital signature**:\
-    When enabled, self-check-in requires the guest to provide a digital signature. If disabled, booking exports can be used so guests can sign manually during check-in.
+- **Digital signature**:\
+  When enabled, self-check-in requires the guest to provide a digital signature. If disabled, booking exports can be used so guests can sign manually during check-in.
 
-*   **Manual reviews**:\
-    When enabled, each self-check-in requires employee verification before it is sent to SES. If disabled, the system sends the self-check-in automatically without manual review.
+- **Manual reviews**:\
+  When enabled, each self-check-in requires employee verification before it is sent to SES. If disabled, the system sends the self-check-in automatically without manual review.
 
 ### Retention policies
 
@@ -109,13 +109,13 @@ These values are expressed in days. Administrators can change them at any time, 
 
 The available retention settings are:
 
-*   **Security log retention period**:\
-    Defines how long security logs are kept in the system.\
-    *The default is 365 days (1 year).*
+- **Security log retention period**:\
+  Defines how long security logs are kept in the system.\
+  _The default is 365 days (1 year)._
 
-*   **Booking retention period**:\
-    Defines how long booking data and its associated communications are kept in the system.\
-    *The default is 1095 days (3 years).*
+- **Booking retention period**:\
+  Defines how long booking data and its associated communications are kept in the system.\
+  _The default is 1095 days (3 years)._
 
 ## Configuration variables
 
@@ -142,7 +142,7 @@ The `app` service (backend + frontend) can be configured using environment varia
 
 <sup>3</sup>: The default Sentry configuration is set to the Sentry account of the developer. It is recommended to change it to your own Sentry account in production. No PII is sent by default.
 
-***
+---
 
 ## Annex A: Obtaining SES credentials
 
