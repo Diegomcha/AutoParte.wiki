@@ -1,8 +1,8 @@
 AutoParte consists of three services:
 
-- **Backend:** Spring Boot 4 REST API using Java 21 and Maven.
-- **Frontend:** React Router single-page application written in TypeScript, with Mantine UI.
-- **OCR service:** Python 3.11 REST microservice using FastAPI, RapidOCR, and Granian.
+*   **Backend:** Spring Boot 4 REST API using Java 21 and Maven.
+*   **Frontend:** React Router single-page application written in TypeScript, with Mantine UI.
+*   **OCR service:** Python 3.11 REST microservice using FastAPI, RapidOCR, and Granian.
 
 The repository also contains a Docker Compose configuration for running the application stack:
 
@@ -18,11 +18,11 @@ The root `docker-compose.yml` is intended for deployment. See [Deployment](Deplo
 
 Install the following tools before starting development:
 
-- [Git](https://git-scm.com/)
-- [Docker](https://docs.docker.com/get-docker/) & Docker Compose V2
-- `backend`: [Java 21](https://www.oracle.com/java/technologies/javase/jdk21-archive-downloads.html)
-- `frontend`: [Bun](https://bun.sh/) 1.4.2 or later
-- `ocr`: [uv](https://docs.astral.sh/uv/), which installs the required Python 3.11 version automatically
+*   [Git](https://git-scm.com/)
+*   [Docker](https://docs.docker.com/get-docker/) & Docker Compose V2
+*   `backend`: [Java 21](https://www.oracle.com/java/technologies/javase/jdk21-archive-downloads.html)
+*   `frontend`: [Bun](https://bun.sh/) 1.4.2 or later
+*   `ocr`: [uv](https://docs.astral.sh/uv/), which installs the required Python 3.11 version automatically
 
 [IntelliJ IDEA Ultimate](https://www.jetbrains.com/idea) is recommended for backend development.\
 [Visual Studio Code](https://code.visualstudio.com/) is recommended for frontend and OCR development.

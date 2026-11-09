@@ -6,10 +6,10 @@ AutoParte runs as a Docker Compose stack. The default setup includes the web app
 
 ## 2. Prerequisites
 
-- A Linux host with at least 2 GB of RAM
-- [Docker Engine](https://docs.docker.com/engine/) v25 or newer
-- [Docker Compose](https://docs.docker.com/compose/) v2
-- A Cloudflare account and a registered domain if you want to expose the app through a Cloudflare Tunnel
+*   A Linux host with at least 2 GB of RAM
+*   [Docker Engine](https://docs.docker.com/engine/) v25 or newer
+*   [Docker Compose](https://docs.docker.com/compose/) v2
+*   A Cloudflare account and a registered domain if you want to expose the app through a Cloudflare Tunnel
 
 ## 3. Prepare the deployment directory
 
@@ -124,7 +124,7 @@ This starts the full stack in detached mode.
 
 Before running AutoParte in a live production environment, verify the following:
 
-- **Pin Docker images**: avoid tagging containers with `main` in production; use a specific release tag from the [GitHub Releases](https://github.com/Diegomcha/AutoParte/releases) page.
-- **Restrict firewall access**: If using Cloudflare Tunnel the firewall can block all inbound traffic, as the tunnel will handle external access.
-- **Protect secret files**: restrict permissions and do not store them in publicly accessible locations.
-- **Use Cloudflare Tunnel**: avoids exposing the host directly to the public internet when possible & makes HTTPs automatic.
+*   **Pin Docker images**: avoid tagging containers with `main` in production; use a specific release tag from the [GitHub Releases](https://github.com/Diegomcha/AutoParte/releases) page.
+*   **Restrict firewall access**: If using Cloudflare Tunnel the firewall can block all inbound traffic, as the tunnel will handle external access.
+*   **Protect secret files**: restrict permissions and do not store them in publicly accessible locations.
+*   **Use Cloudflare Tunnel**: avoids exposing the host directly to the public internet when possible & makes HTTPs automatic.
