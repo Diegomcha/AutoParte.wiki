@@ -6,10 +6,11 @@ AutoParte runs as a Docker Compose stack. The default setup includes the web app
 
 ## 2. Prerequisites
 
-*   A Linux host with at least 2 GB of RAM
-*   [Docker Engine](https://docs.docker.com/engine/) v25 or newer
-*   [Docker Compose](https://docs.docker.com/compose/) v2
-*   A Cloudflare account and a registered domain if you want to expose the app through a Cloudflare Tunnel
+- A Linux host with at least 2 GB of RAM
+- [Docker Engine](https://docs.docker.com/engine/) v25 or newer
+- [Docker Compose](https://docs.docker.com/compose/) v2
+- Being logged in to [dhi.io](https://dev.to/danielcristho/introduction-to-dhi-1ncp) to pull the required Docker images
+- A Cloudflare account and a registered domain if you want to expose the app through a Cloudflare Tunnel
 
 ## 3. Prepare the deployment directory
 
@@ -48,7 +49,7 @@ If you do not want to use Cloudflare, see [Deploying without Cloudflare tunnels]
 
 ### `db_encryption_key.txt`
 
-> \[!CAUTION]
+> [!CAUTION]
 > If this key is lost or changed, all encrypted data in the database will become permanently unrecoverable. Back it up securely.
 
 This value is used to encrypt sensitive data in the database. It must be exactly 16, 24, or 32 characters long.
@@ -67,7 +68,7 @@ This file contains the PostgreSQL database password used by the database contain
 
 ### `initial_admin_password.txt` (optional)
 
-> \[!NOTE]
+> [!NOTE]
 > If this file is omitted, the default password falls back to `admin`.
 
 This file sets the password for the initial `admin` user created on first boot.
@@ -78,7 +79,7 @@ To disable the bootstrap password, remove both the file and the corresponding se
 
 ### A. Enable GPU acceleration for OCR
 
-> \[!NOTE]
+> [!NOTE]
 > The CPU-based OCR setup is fast enough for most use cases, so this is usually unnecessary.
 
 If your host has an NVIDIA GPU, you can offload OCR work to the GPU for better performance:
@@ -124,7 +125,7 @@ This starts the full stack in detached mode.
 
 Before running AutoParte in a live production environment, verify the following:
 
-*   **Pin Docker images**: avoid tagging containers with `main` in production; use a specific release tag from the [GitHub Releases](https://github.com/Diegomcha/AutoParte/releases) page.
-*   **Restrict firewall access**: If using Cloudflare Tunnel the firewall can block all inbound traffic, as the tunnel will handle external access.
-*   **Protect secret files**: restrict permissions and do not store them in publicly accessible locations.
-*   **Use Cloudflare Tunnel**: avoids exposing the host directly to the public internet when possible & makes HTTPs automatic.
+- **Pin Docker images**: avoid tagging containers with `main` in production; use a specific release tag from the [GitHub Releases](https://github.com/Diegomcha/AutoParte/releases) page.
+- **Restrict firewall access**: If using Cloudflare Tunnel the firewall can block all inbound traffic, as the tunnel will handle external access.
+- **Protect secret files**: restrict permissions and do not store them in publicly accessible locations.
+- **Use Cloudflare Tunnel**: avoids exposing the host directly to the public internet when possible & makes HTTPs automatic.

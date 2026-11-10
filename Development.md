@@ -19,7 +19,7 @@ The root `docker-compose.yml` is intended for deployment. See [Deployment](Deplo
 Install the following tools before starting development:
 
 - [Git](https://git-scm.com/)
-- [Docker](https://docs.docker.com/get-docker/) & Docker Compose V2
+- [Docker](https://docs.docker.com/get-docker/), Docker Compose V2 & being [logged-in to dhi.io](https://dev.to/danielcristho/introduction-to-dhi-1ncp).
 - `backend`: [Java 21](https://www.oracle.com/java/technologies/javase/jdk21-archive-downloads.html)
 - `frontend`: [Bun](https://bun.sh/) 1.4.2 or later & [Node.js](https://nodejs.org/) 24 or later
 - `ocr`: [uv](https://docs.astral.sh/uv/), which installs the required Python 3.11 version automatically
@@ -44,34 +44,38 @@ cd backend
 
 ### Configure environment variables
 
-> \[!CAUTION]
+> [!CAUTION]
 > Do not commit `.env` files or their secrets.
 
 Use the following template and replace the placeholder values:
 
 ```sh
-# Required. Set sentry.enabled=false in application.properties to disable Sentry.
-SENTRY_AUTH_TOKEN=
+# Required database password.
+DB_PASSWORD=
+
+
+# Optional encryption key. Must be exactly 16, 24, or 32 characters. By default 'autoparte-autopa' is used.
+DB_ENCRYPTION_KEY=
 
 # Optional SES pre-production credentials.
 SES_USERNAME=
 SES_PASSWORD=
 SES_LANDLORD_CODE=
-
-# Required database password.
-DB_PASSWORD=
-
-# Optional encryption key. Must be exactly 16, 24, or 32 characters.
-DB_ENCRYPTION_KEY=
 ```
 
-### Configure Sentry
+### [Optional] Configure Sentry
 
 Update Sentry in `src/main/resources/application.properties` as needed. See the [Spring Boot Sentry configuration reference](https://docs.sentry.io/platforms/java/guides/spring-boot/configuration/options/).
 
 ```properties
 sentry.enabled=true
 sentry.dsn=https://<your-sentry-dsn>
+```
+
+Add the Sentry auth token to `.env`:
+
+```sh
+SENTRY_AUTH_TOKEN=<your-sentry-auth-token>
 ```
 
 ### Start the service
@@ -84,7 +88,7 @@ From the `backend` directory, run:
 ./mvnw spring-boot:run -Dspring-boot.run.profiles=dev
 ```
 
-The backend is available on port `8080`. Its OpenAPI documentation is available at <http://localhost:8080/api/docs>.
+The backend is available on port `8080`. Its OpenAPI documentation is available at <http://localhost:8080/api/docs/ui>.
 
 ### Run tests
 
@@ -99,11 +103,11 @@ Run the backend test suite from IntelliJ IDEA or with Maven:
 From the repository root:
 
 ```bash
-cd frontend
+cd ../frontend
 bun install
 ```
 
-### Configure Sentry
+### [Optional] Configure Sentry
 
 Create `.env.sentry-build-plugin` in the `frontend` directory. This file is used by the Sentry build plugin to upload source maps and must not be committed:
 
@@ -115,26 +119,35 @@ Configure the DSN, environment, and other runtime options in `entry.client.tsx`.
 
 ### Start the development server
 
-> \[!NOTE]
+> [!NOTE]
 > The frontend proxies `/api` requests to the backend, so the backend must be running locally on port `8080` for API requests and type generation to work.
 
 ```bash
 bun run dev
 ```
 
+### Run tests
+
+```bash
+bun run test
+```
+
 ### Available scripts
 
 Run these commands from `frontend`:
 
-| Command             | Description                                                                                  |
-| ------------------- | -------------------------------------------------------------------------------------------- |
-| `bun run build`     | Build the frontend SPA for production.                                                       |
-| `bun run lint`      | Run ESLint and Prettier checks.                                                              |
-| `bun run lint:fix`  | Fix ESLint and Prettier issues where possible.                                               |
-| `bun run test`      | Run the Vitest test suite.                                                                   |
-| `bun run test:cov`  | Run Vitest and generate a coverage report.                                                   |
-| `bun run typecheck` | Generate types and run TypeScript type checking.                                             |
-| `bun run typegen`   | Generate OpenAPI and React Router route types. The backend must be available on port `8080`. |
+| Command                | Description                                                                                  |
+| ---------------------- | -------------------------------------------------------------------------------------------- |
+| `bun run dev`          | Start the frontend development server with hot reloading.                                    |
+| `bun run build`        | Build the frontend SPA for production.                                                       |
+| `bun run lint`         | Run ESLint and Prettier checks.                                                              |
+| `bun run lint:fix`     | Fix ESLint and Prettier issues where possible.                                               |
+| `bun run lint:ci`      | Run linting outputting the results to a JSON for SonarQube.                                  |
+| `bun run test`         | Run the Vitest test suite.                                                                   |
+| `bun run test:cov`     | Run Vitest and generate a coverage report.                                                   |
+| `bun run typecheck`    | Generate types and run TypeScript type checking.                                             |
+| `bun run typecheck:ci` | Generate React Router route types & type checks the application using TypeScript.            |
+| `bun run typegen`      | Generate OpenAPI and React Router route types. The backend must be available on port `8080`. |
 
 ## 5. OCR service development
 
@@ -143,7 +156,7 @@ The OCR service uses FastAPI for its REST API, RapidOCR for text recognition, an
 From the repository root:
 
 ```bash
-cd ocr
+cd ../ocr
 uv sync --locked --extra dev,cpu
 ```
 
@@ -165,7 +178,7 @@ uv run -m pytest
 
 ### Docker images
 
-> \[!NOTE]
+> [!NOTE]
 > If GPU acceleration is not working, check the Docker [documentation](https://docs.docker.com/engine/containers/gpu/#prerequisites) on GPU access.
 
 #### Build
