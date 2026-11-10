@@ -63,6 +63,15 @@ SES_PASSWORD=
 SES_LANDLORD_CODE=
 ```
 
+### Create db bind directory
+
+To allow accessing the database files from the host, create a directory for the PostgreSQL container to bind to:
+
+```bash
+mkdir -p ./db_data
+chmod 777 ./db_data # Ensure the database container can write to this directory
+```
+
 ### [Optional] Configure Sentry
 
 Update Sentry in `src/main/resources/application.properties` as needed. See the [Spring Boot Sentry configuration reference](https://docs.sentry.io/platforms/java/guides/spring-boot/configuration/options/).
