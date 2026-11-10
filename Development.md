@@ -1,8 +1,8 @@
 AutoParte consists of three services:
 
-- **Backend:** Spring Boot 4 REST API using Java 21 and Maven.
-- **Frontend:** React Router SPA written in TypeScript, with Mantine UI.
-- **OCR service:** Python 3.11 REST microservice using FastAPI, RapidOCR, and Granian.
+*   **Backend:** Spring Boot 4 REST API using Java 21 and Maven.
+*   **Frontend:** React Router SPA written in TypeScript, with Mantine UI.
+*   **OCR service:** Python 3.11 REST microservice using FastAPI, RapidOCR, and Granian.
 
 The repository also contains a Docker Compose configuration for running the application stack:
 
@@ -18,11 +18,11 @@ The root `docker-compose.yml` is intended for deployment. See [Deployment](Deplo
 
 Install the following tools before starting development:
 
-- [Git](https://git-scm.com/)
-- [Docker](https://docs.docker.com/get-docker/), Docker Compose V2 & being [logged-in to dhi.io](https://dev.to/danielcristho/introduction-to-dhi-1ncp).
-- `backend`: [Java 21](https://www.oracle.com/java/technologies/javase/jdk21-archive-downloads.html)
-- `frontend`: [Bun](https://bun.sh/) 1.4.2 or later & [Node.js](https://nodejs.org/) 24 or later
-- `ocr`: [uv](https://docs.astral.sh/uv/), which installs the required Python 3.11 version automatically
+*   [Git](https://git-scm.com/)
+*   [Docker](https://docs.docker.com/get-docker/), Docker Compose V2 & being [logged-in to dhi.io](https://dev.to/danielcristho/introduction-to-dhi-1ncp).
+*   `backend`: [Java 21](https://www.oracle.com/java/technologies/javase/jdk21-archive-downloads.html)
+*   `frontend`: [Bun](https://bun.sh/) 1.4.2 or later & [Node.js](https://nodejs.org/) 24 or later
+*   `ocr`: [uv](https://docs.astral.sh/uv/), which installs the required Python 3.11 version automatically
 
 [IntelliJ IDEA Ultimate](https://www.jetbrains.com/idea) is recommended for backend development.\
 [Visual Studio Code](https://code.visualstudio.com/) is recommended for frontend and OCR development.
@@ -44,7 +44,7 @@ cd backend
 
 ### Configure environment variables
 
-> [!CAUTION]
+> \[!CAUTION]
 > Do not commit `.env` files or their secrets.
 
 Use the following template and replace the placeholder values:
@@ -72,7 +72,7 @@ mkdir -p ./db_data
 chmod 777 ./db_data # Ensure the database container can write to this directory
 ```
 
-### [Optional] Configure Sentry
+### \[Optional] Configure Sentry
 
 Update Sentry in `src/main/resources/application.properties` as needed. See the [Spring Boot Sentry configuration reference](https://docs.sentry.io/platforms/java/guides/spring-boot/configuration/options/).
 
@@ -116,7 +116,7 @@ cd ../frontend
 bun install
 ```
 
-### [Optional] Configure Sentry
+### \[Optional] Configure Sentry
 
 Create `.env.sentry-build-plugin` in the `frontend` directory. This file is used by the Sentry build plugin to upload source maps and must not be committed:
 
@@ -128,7 +128,7 @@ Configure the DSN, environment, and other runtime options in `entry.client.tsx`.
 
 ### Start the development server
 
-> [!NOTE]
+> \[!NOTE]
 > The frontend proxies `/api` requests to the backend, so the backend must be running locally on port `8080` for API requests and type generation to work.
 
 ```bash
@@ -187,7 +187,7 @@ uv run -m pytest
 
 ### Docker images
 
-> [!NOTE]
+> \[!NOTE]
 > If GPU acceleration is not working, check the Docker [documentation](https://docs.docker.com/engine/containers/gpu/#prerequisites) on GPU access.
 
 #### Build
