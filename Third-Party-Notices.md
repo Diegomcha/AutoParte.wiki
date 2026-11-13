@@ -1,4 +1,4 @@
-*Last updated: 2026-11-12 20:04:48 UTC*
+*Last updated: 2026-11-13 23:08:46 UTC*
 
 ## 1. Frontend (npm)
 
@@ -219,14 +219,14 @@
 | onnxruntime | 1.31.0 | MIT License |
 | onnxruntime-gpu | 1.31.0 | MIT License |
 | opencv-python-headless | 5.0.0.93 | Apache Software License |
-| opentelemetry-api | 1.45.1 | Apache-2.0 |
+| opentelemetry-api | 1.45.2 | Apache-2.0 |
 | opentelemetry-exporter-http-transport | 0.66b1 | Apache-2.0 |
 | opentelemetry-exporter-otlp-common | 0.66b1 | Apache-2.0 |
 | opentelemetry-exporter-otlp-proto-common | 1.45.1 | Apache-2.0 |
 | opentelemetry-exporter-otlp-proto-http | 1.45.1 | Apache-2.0 |
 | opentelemetry-proto | 1.45.1 | Apache-2.0 |
-| opentelemetry-sdk | 1.45.1 | Apache-2.0 |
-| opentelemetry-semantic-conventions | 0.66b1 | Apache-2.0 |
+| opentelemetry-sdk | 1.45.2 | Apache-2.0 |
+| opentelemetry-semantic-conventions | 0.66b2 | Apache-2.0 |
 | packaging | 26.3 | Apache-2.0 OR BSD-2-Clause |
 | pillow | 13.0.0 | MIT-CMU |
 | pluggy | 1.7.0 | MIT License |

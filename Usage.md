@@ -104,8 +104,8 @@ Once a booking contains all required data for confirmation, click the "Confirm" 
 
 ### 4.2. Confirmation pending
 
-> [!NOTE]
-> Please note that the confirmation process is asynchronous and may take **up to 15 minutes to complete**.  
+> \[!NOTE]
+> Please note that the confirmation process is asynchronous and may take **up to 15 minutes to complete**.\
 > Furthermore, this delay may vary depending on the configuration made by the administrator.
 
 Upon request, the booking details are transmitted to SES. The status updates to "Pending confirmation," and the booking locks against further edits.
@@ -210,8 +210,8 @@ Once all requirements are satisfied, check-in can be requested from the booking 
 
 ### 7.2. Check-in pending
 
-> [!NOTE]
-> Please note that the check-in process is asynchronous and may take **up to 15 minutes to complete**.  
+> \[!NOTE]
+> Please note that the check-in process is asynchronous and may take **up to 15 minutes to complete**.\
 > Furthermore, this delay may vary depending on the configuration made by the administrator.
 
 Upon submission to SES, status updates to "Pending check in" and the record locks for editing.
