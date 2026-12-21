@@ -1,8 +1,8 @@
 AutoParte consta de tres servicios:
 
-*   **Backend:** API REST de Spring Boot 4 usando Java 21 y Maven.
-*   **Frontend:** SPA de React Router escrita en TypeScript, con Mantine UI.
-*   **Servicio OCR:** Microservicio REST de Python 3.11 usando FastAPI, RapidOCR y Granian.
+- **Backend:** API REST de Spring Boot 4 usando Java 21 y Maven.
+- **Frontend:** SPA de React Router escrita en TypeScript, con Mantine UI.
+- **Servicio OCR:** Microservicio REST de Python 3.11 usando FastAPI, RapidOCR y Granian.
 
 El repositorio también contiene una configuración de Docker Compose para ejecutar la pila (stack) de la aplicación:
 
@@ -18,11 +18,11 @@ El archivo `docker-compose.yml` de la raíz está destinado al despliegue. Consu
 
 Instala las siguientes herramientas antes de comenzar el desarrollo:
 
-*   [Git](https://git-scm.com/)
-*   [Docker](https://docs.docker.com/get-docker/), Docker Compose V2 y haber [iniciado sesión en dhi.io](https://dev.to/danielcristho/introduction-to-dhi-1ncp).
-*   `backend`: [Java 21](https://www.oracle.com/java/technologies/javase/jdk21-archive-downloads.html)
-*   `frontend`: [Bun](https://bun.sh/) 1.4.2 o posterior y [Node.js](https://nodejs.org/) 24 o posterior
-*   `ocr`: [uv](https://docs.astral.sh/uv/), que instala la versión requerida de Python 3.11 automáticamente
+- [Git](https://git-scm.com/)
+- [Docker](https://docs.docker.com/get-docker/), Docker Compose V2 y haber [iniciado sesión en dhi.io](https://dev.to/danielcristho/introduction-to-dhi-1ncp).
+- `backend`: [Java 21](https://www.oracle.com/java/technologies/javase/jdk21-archive-downloads.html)
+- `frontend`: [Bun](https://bun.sh/) 1.4.2 o posterior y [Node.js](https://nodejs.org/) 24 o posterior
+- `ocr`: [uv](https://docs.astral.sh/uv/), que instala la versión requerida de Python 3.11 automáticamente
 
 Se recomienda [IntelliJ IDEA Ultimate](https://www.jetbrains.com/idea) para el desarrollo del backend.\
 Se recomienda [Visual Studio Code](https://code.visualstudio.com/) para el desarrollo del frontend y del OCR.
@@ -61,15 +61,6 @@ DB_ENCRYPTION_KEY=
 SES_USERNAME=
 SES_PASSWORD=
 SES_LANDLORD_CODE=
-```
-
-### Crear directorio de enlace (bind) para la base de datos
-
-Para permitir el acceso a los archivos de la base de datos desde el host, crea un directorio para que el contenedor de PostgreSQL se enlace a él:
-
-```bash
-mkdir -p ./db_data
-chmod 777 ./db_data # Asegura que el contenedor de la base de datos pueda escribir en este directorio
 ```
 
 ### \[Opcional] Configurar Sentry
@@ -145,17 +136,17 @@ bun run test
 
 Ejecuta estos comandos desde `frontend`:
 
-| Comando                | Descripción                                                                                           |
-| ---------------------- | ----------------------------------------------------------------------------------------------------- |
-| `bun run dev`          | Inicia el servidor de desarrollo del frontend con recarga en caliente (hot reloading).                |
-| `bun run build`        | Compila la SPA del frontend para producción.                                                          |
-| `bun run lint`         | Ejecuta las comprobaciones de ESLint y Prettier.                                                      |
-| `bun run lint:fix`     | Corrige los problemas de ESLint y Prettier donde sea posible.                                         |
-| `bun run lint:ci`      | Ejecuta el linter generando los resultados en un JSON para SonarQube.                                 |
-| `bun run test`         | Ejecuta el conjunto de pruebas de Vitest.                                                             |
-| `bun run test:cov`     | Ejecuta Vitest y genera un informe de cobertura.                                                      |
-| `bun run typecheck`    | Genera los tipos y ejecuta la comprobación de tipos de TypeScript.                                    |
-| `bun run typecheck:ci` | Genera los tipos de rutas de React Router y comprueba los tipos de la aplicación usando TypeScript.   |
+| Comando                | Descripción                                                                                                   |
+| ---------------------- | ------------------------------------------------------------------------------------------------------------- |
+| `bun run dev`          | Inicia el servidor de desarrollo del frontend con recarga en caliente (hot reloading).                        |
+| `bun run build`        | Compila la SPA del frontend para producción.                                                                  |
+| `bun run lint`         | Ejecuta las comprobaciones de ESLint y Prettier.                                                              |
+| `bun run lint:fix`     | Corrige los problemas de ESLint y Prettier donde sea posible.                                                 |
+| `bun run lint:ci`      | Ejecuta el linter generando los resultados en un JSON para SonarQube.                                         |
+| `bun run test`         | Ejecuta el conjunto de pruebas de Vitest.                                                                     |
+| `bun run test:cov`     | Ejecuta Vitest y genera un informe de cobertura.                                                              |
+| `bun run typecheck`    | Genera los tipos y ejecuta la comprobación de tipos de TypeScript.                                            |
+| `bun run typecheck:ci` | Genera los tipos de rutas de React Router y comprueba los tipos de la aplicación usando TypeScript.           |
 | `bun run typegen`      | Genera los tipos de OpenAPI y de rutas de React Router. El backend debe estar disponible en el puerto `8080`. |
 
 ## 5. Desarrollo del servicio OCR
